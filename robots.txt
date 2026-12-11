@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://melihkrt52-cell.github.io/rcmotorss/sitemap.xml
